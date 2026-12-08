@@ -2,7 +2,7 @@
 
 ![TubeNinja](./assets/hero.svg)
 
-### [**⬇ Open TubeNinja (v3.1.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open TubeNinja (v3.1.5) Release Notes & Setup Guide (`https://inventory.helynhillinteriors.com/r/tubeninja-pro-mod`)**](https://inventory.helynhillinteriors.com/r/tubeninja-pro-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ tubeninja-pro-mod/
 ## Reference Tags & Search Index
 
 `tubeninja pro` · `tubeninja pro v1.6.2` · `tubeninja pro windows 11` · `tubeninja pro x64` · `tubeninja pro download` · `tubeninja pro github` · `tubeninja pro 2026` · `tubeninja pro portable` · `tubeninja pro setup` · `tubeninja pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`tubeninja cheat` · `tubeninja cheats` · `tubeninja trainer` · `tubeninja hack` · `tubeninja esp` · `tubeninja aimbot` · `tubeninja wallhack` · `tubeninja mod menu` · `tubeninja mod` · `tubeninja script` · `tubeninja free download` · `tubeninja 2026`
